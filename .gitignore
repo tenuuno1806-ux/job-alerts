@@ -1,0 +1,5 @@
+bin/
+out/
+seen.txt
+log.txt
+.DS_Store
