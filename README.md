@@ -82,15 +82,11 @@ Jane Street showed 215 jobs but 0 internships, with no error. I searched the raw
 
 ## What I learned
 
-## What I learned
-
-## What I learned
-
 **Working with a REST API.** I had never called an API from Java before. I learned to send a request with `HttpClient`, check the status code before trusting the response, and use Gson to turn JSON into objects. What made it click was seeing that each `{ }` in the JSON maps to its own class, which is why a job's location needed a `Location` class instead of a `String`.
 
-**No error doesn't mean it's correct.** Jane Street showed 215 jobs and 0 internships, and nothing crashed. That number looked very wrong, so I searched the raw JSON and found that they label internships in a separate Employment Type field. My filter only read titles, so it had been skipping about 40 internships. Now I check whether a result makes sense, not just whether the code runs.
+**No error doesn't mean it's correct.** Jane Street showed 215 jobs and 0 internships, and nothing crashed. That number looked wrong, so I checked the raw JSON and found they label internships in a separate Employment Type field. My filter only read titles, so it skipped about 40 internships. Now I check whether a result makes sense, not just whether the code runs.
 
-**Choosing a data structure for a reason.** The program has to ask "have I seen this job?" for every internship it finds. A `HashSet` answers that in O(1) on average, while a list would have to be searched each time. I also learned that a variable disappears when the program ends, so I save the IDs to a file and load them on the next run.
+**Choosing a data structure for a reason.**The program has to ask, "Have I seen this job?" for every internship it finds. A `HashSet` answers that in O(1) on average, while a list would have to be searched each time. I also learned that a variable disappears when the program ends, so I save the IDs to a file and load them on the next run.
 
 **Isolating a problem.** When notifications didn't appear, I ran the notification command by itself in the terminal. It didn't show up there either, which told me the problem was my Mac's settings and not my Java code.
 
