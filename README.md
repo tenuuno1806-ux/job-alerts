@@ -49,7 +49,8 @@ janestreet: 215 jobs
 Needs macOS and Java 17 or newer. Gson is included in `lib`.
 
 ```
-git clone https://github.com/tenuuno1806-ux/job-alerts.gitcd job-alerts
+git clone https://github.com/tenuuno1806-ux/job-alerts.git
+cd job-alerts
 sh run.sh
 ```
 
